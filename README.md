@@ -9,6 +9,10 @@ implementation_status: governed-development-system-active
 
 # content.md
 
+> **Looking for the tool to install?** It's the `content-md` package on npm (with a hyphen), currently 1.0.8. Run `npx content-md init --claude` in your project, or swap `--claude` for `--cursor`, `--codex`, `--vscode` or `--windsurf`. Setup and docs are at [agarau.dev/content-md](https://agarau.dev/content-md).
+>
+> This repository holds an earlier prototype called `contentmd` (no hyphen). That package was never published to npm, so the `npx contentmd` commands below won't work from the registry.
+
 `content.md` is a repository-native content-design system: a durable content contract plus a governed agent workflow that can understand a product, make content decisions, draft and evaluate language, learn from project-owned comparisons, change implementation safely, and keep the product's language coherent over time.
 
 The system owns the content-design process and its structured memory. Products and organizations retain authority over facts, policies, approvals, provider access, publication, and product outcomes. The implementation is substantial but remains a development system: it does not prove universal writing effectiveness, production authority, or a released product.
